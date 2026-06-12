@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugar & Bloom | Handcrafted Happiness</title>
+    <meta name="description"
+        content="Sugar & Bloom — a whimsical bakery where every treat is handcrafted with love. Fresh cupcakes, flaky croissants, and dreamy cakes baked daily.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="#" class="logo"><span class="emoji">🧁</span> Sugar & Bloom</a>
+        <ul class="nav-links">
+            <li><a href="#specials">Today's Specials</a></li>
+            <li><a href="#treats">Our Treats</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><button class="btn-order"
+                    onclick="document.querySelector('#order').scrollIntoView({behavior:'smooth'})">Order Now 🎀</button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <div class="hero-badge pop-in">✨ Freshly baked every morning</div>
+                <h1 class="pop-in pop-delay-1">Life is <span class="highlight">Sweeter</span> with Sprinkles</h1>
+                <p class="pop-in pop-delay-2">Welcome to Sugar & Bloom! We handcraft every cupcake, croissant, and
+                    dreamy pastry with butter, love, and a pinch of whimsy. Come taste happiness.</p>
+                <div class="hero-actions pop-in pop-delay-3">
+                    <a href="#treats" class="btn-primary">See Our Treats 🍰</a>
+                    <a href="#specials" class="btn-secondary">Today's Specials</a>
+                </div>
+            </div>
+            <div class="hero-image pop-in pop-delay-4">
+                <img src="hero.png" alt="Sugar & Bloom bakery illustration">
+            </div>
+        </div>
+    </section>
+
+    <!-- DAILY SPECIALS -->
+    <section id="specials" class="specials-section">
+        <div class="section-header">
+            <div class="tag pop-in">~ freshly picked ~</div>
+            <h2 class="pop-in pop-delay-1">Today's Specials 🌸</h2>
+            <span class="squiggle pop-in pop-delay-2">~ ~ ~</span>
+        </div>
+
+        <div class="specials-scroll">
+            <div class="special-card pop-in">
+                <div class="day">Monday</div>
+                <div class="treat-name">Lemon Drizzle Loaf</div>
+                <p>Tangy lemon glaze on soft sponge</p>
+                <span class="price-tag">$6.50</span>
+            </div>
+            <div class="special-card pop-in pop-delay-1">
+                <div class="day">Tuesday</div>
+                <div class="treat-name">Caramel Pecan Rolls</div>
+                <p>Sticky caramel, toasted pecans, pure joy</p>
+                <span class="price-tag">$5.00</span>
+            </div>
+            <div class="special-card pop-in pop-delay-2">
+                <div class="day">Wednesday</div>
+                <div class="treat-name">Matcha Cream Puffs</div>
+                <p>Light choux, matcha custard filling</p>
+                <span class="price-tag">$4.50</span>
+            </div>
+            <div class="special-card pop-in pop-delay-3">
+                <div class="day">Thursday</div>
+                <div class="treat-name">Berry Galette</div>
+                <p>Rustic pastry, mixed berries, vanilla</p>
+                <span class="price-tag">$7.00</span>
+            </div>
+            <div class="special-card pop-in pop-delay-4">
+                <div class="day">Friday</div>
+                <div class="treat-name">Chocolate Lava Muffins</div>
+                <p>Molten center, dusted cocoa, heaven</p>
+                <span class="price-tag">$5.50</span>
+            </div>
+            <div class="special-card pop-in pop-delay-5">
+                <div class="day">Weekend</div>
+                <div class="treat-name">Strawberry Shortcake</div>
+                <p>Layers of cream, fresh strawberries</p>
+                <span class="price-tag">$8.00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- TREATS GALLERY -->
+    <section id="treats">
+        <div class="section-header">
+            <div class="tag pop-in">~ our menu ~</div>
+            <h2 class="pop-in pop-delay-1">The Sweet Gallery 🎨</h2>
+            <span class="squiggle pop-in pop-delay-2">~ ~ ~</span>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="treat-card pop-in">
+                <div class="treat-image">
+                    <img src="cupcakes.png" alt="Frosted cupcakes">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Bestseller ⭐</div>
+                    <h3>Frosted Cupcakes</h3>
+                    <p>Fluffy vanilla sponge topped with swirled buttercream and rainbow sprinkles.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">$4.50</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treat-card pop-in pop-delay-1">
+                <div class="treat-image" style="background: #FFF3E0;">
+                    <img src="croissants.png" alt="Buttery croissants">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Morning Fave 🌅</div>
+                    <h3>Butter Croissants</h3>
+                    <p>72-hour laminated dough, impossibly flaky, served warm from the oven.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">$3.50</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treat-card pop-in pop-delay-2">
+                <div class="treat-image" style="background: #FCE4EC;">
+                    <img src="cake.png" alt="Celebration cake">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Made to Order 🎉</div>
+                    <h3>Celebration Cake</h3>
+                    <p>Custom layered cakes with your choice of flavor, frosting, and decorations.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">From $35</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treat-card pop-in pop-delay-3">
+                <div class="treat-image" style="background: var(--lavender);">
+                    <img src="cupcakes.png" alt="Macarons">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Delicate 💜</div>
+                    <h3>French Macarons</h3>
+                    <p>Crisp shells, chewy centers. Lavender, pistachio, and rose flavors.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">$2.50 each</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treat-card pop-in pop-delay-4">
+                <div class="treat-image" style="background: var(--butter);">
+                    <img src="croissants.png" alt="Danish pastries">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Cozy Mornings ☕</div>
+                    <h3>Danish Pastries</h3>
+                    <p>Almond cream, seasonal fruit, and a golden flaky shell. Pairs perfectly with coffee.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">$4.00</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treat-card pop-in pop-delay-5">
+                <div class="treat-image" style="background: var(--mint);">
+                    <img src="cake.png" alt="Mini cheesecakes">
+                </div>
+                <div class="treat-body">
+                    <div class="treat-category">Petite 🍓</div>
+                    <h3>Mini Cheesecakes</h3>
+                    <p>Creamy New York style cheesecake bites with berry compote and graham crust.</p>
+                    <div class="treat-footer">
+                        <span class="treat-price">$5.00</span>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+        <div class="about-grid">
+            <div class="about-image pop-in">
+                <img src="hero.png" alt="Our bakery">
+            </div>
+            <div class="about-text">
+                <div class="tag pop-in">~ est. 2018 ~</div>
+                <h2 class="pop-in pop-delay-1">Baked with Love & a Little Chaos</h2>
+                <p class="pop-in pop-delay-2">Sugar & Bloom started in a tiny home kitchen with a dream, a whisk, and
+                    way too much butter. Today, we're a cozy neighborhood bakery that still makes everything by hand —
+                    because some things shouldn't be rushed.</p>
+                <p class="pop-in pop-delay-3">We source our flour from local mills, our berries from nearby farms, and
+                    our chocolate from a Belgian maker we've known for years. Every morning at 4am, the ovens light up
+                    and the magic begins.</p>
+                <div class="quote pop-in pop-delay-4">~ "Baking is love made edible" ~</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="order">
+        <div class="cta-card pop-in">
+            <h2>Craving Something Sweet?</h2>
+            <p>Order ahead for pickup or stop by — we'd love to see you! Custom cakes available with 48-hour notice. 🎂
+            </p>
+            <a href="tel:+15550199" class="btn-primary">Call to Order 📞</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">🧁 Sugar & Bloom</div>
+                <p>A whimsical little bakery where every treat is handcrafted with love, butter, and a sprinkle of
+                    magic.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Visit Us 🏠</h4>
+                <a href="#">14 Blossom Street</a>
+                <a href="#">Portland, OR 97201</a>
+                <a href="#">Tue–Sun, 7am–5pm</a>
+            </div>
+            <div class="footer-col">
+                <h4>Say Hi 💌</h4>
+                <a href="#">hello@sugarandbloom.com</a>
+                <a href="#">+1 (503) 555-0199</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Sugar & Bloom. Made with 🤍 and flour.</span>
+            <span>Privacy · Terms</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
